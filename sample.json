@@ -1,0 +1,4342 @@
+{
+    "conversation": {
+        "_id": "69db0f92ff2f204c5ac9182c",
+        "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+        "platformConversationId": "69db0f8bef68ef95de59d383",
+        "bot": "682f6104fea69370ed51bc71",
+        "intents": [
+            "69cc885f1a5070080b6a984c",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a"
+        ],
+        "meaningfulIntents": [
+            "69cc885f1a5070080b6a984c",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a",
+            "69b1986a728e5ad2176ebe0a"
+        ],
+        "hasVisitorMessages": true,
+        "hasResponseMessages": true,
+        "hasActions": true,
+        "hasContentActions": true,
+        "hasFailedActions": false,
+        "hasTechnicalDifficultyReplies": false,
+        "notUnderstoodMessages": [
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        "wasLastMessageUnderstood": true,
+        "startTime": "2026-04-12T03:20:50.046Z",
+        "escalation": {
+            "tried": false,
+            "successful": false
+        },
+        "automation": {
+            "botMessages": 23,
+            "visitorMessages": 13
+        },
+        "agents": [],
+        "labels": [
+            "API-Zendesk User lookup-Success",
+            "API-Get Zendesk ticket-Failure",
+            "API-Get Zendesk ticket-Success",
+            "chat_inactive"
+        ],
+        "publicSession": "69db0f92ff2f204c5ac9182b",
+        "channel": "chat",
+        "testMode": false,
+        "resolutions": [],
+        "visitorDropped": false,
+        "hasSessionEnded": false,
+        "automatedResolution": false,
+        "hasAgentMessages": false,
+        "hasKbAnswers": true,
+        "hasProcedureExecutions": true,
+        "hasRagAnswers": true,
+        "hasSuccessfulRagAnswers": true,
+        "activeSegments": [],
+        "hasDialogs": true,
+        "languages": [
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db0fc6ff2f204c5ac91b00"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db0fe641c0faa3d32492ec"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db1009ff2f204c5ac92281"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db1029608b0f301a219f68"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db10ddf26b4467c5f1c850"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db10e2f26b4467c5f1c90b"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db10fa4588da645218d9be"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db1120e58e952057827606"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db1123e58e95205782763b"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db117ecab708d27c5d87d9"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db1180cab708d27c5d8816"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db12803d6e06b81af0d03e"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db12823d6e06b81af0d077"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db12abcee9ba32f8b9e3da"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db134bff2f204c5ac97a55"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db134dff2f204c5ac97a96"
+            },
+            {
+                "languageId": "697d36e0167231f326d13b23",
+                "language": "nor",
+                "localeInfo": [
+                    "nor",
+                    "no"
+                ],
+                "_id": "69db1356f26b4467c5f228b8"
+            }
+        ],
+        "__v": 0,
+        "duration": 965,
+        "endTime": "2026-04-12T03:36:54.666Z",
+        "conversationStatus": "botHandled",
+        "status": "aiAgentHandled",
+        "lastActiveLanguage": {
+            "languageId": "697d36e0167231f326d13b23",
+            "language": "nor",
+            "localeInfo": [
+                "nor",
+                "no"
+            ],
+            "_id": "69db1356f26b4467c5f228b7"
+        },
+        "interruptedDialogs": 1,
+        "conversationData": {
+            "integrationId": "6222559b3fc10900f0ff2456",
+            "usedLanguage": "eng",
+            "lastDetectedLanguage": "nor",
+            "active_language": "nor",
+            "confidence_score": 100,
+            "email": null,
+            "user_tags": [
+                "overseer",
+                "cmod",
+                "only_ai",
+                "project_manager",
+                "free"
+            ],
+            "ticket_number": "6394",
+            "ticket_status": "open"
+        },
+        "conversationSource": "historicalData"
+    },
+    "log": [
+        {
+            "type": "action",
+            "action": {
+                "id": "6939b885872878a146d2352a",
+                "task": "getUser",
+                "sanitize": false,
+                "inputs": [
+                    {
+                        "key": "email",
+                        "values": [],
+                        "saveAs": "email"
+                    }
+                ],
+                "name": "Get email",
+                "target": "sunshine",
+                "dataV2": [
+                    {
+                        "key": "email",
+                        "value": [],
+                        "saveAs": "email"
+                    }
+                ]
+            },
+            "timestamp": "2026-04-12T03:20:50.071Z",
+            "source": {
+                "type": "event",
+                "eventId": "68813e532b316925f327c049",
+                "eventName": "chatStarted"
+            },
+            "_id": "69db0f923b42a4a39ab224e7"
+        },
+        {
+            "_id": "69db0f92ff2f204c5ac91840",
+            "type": "message",
+            "timestamp": "2026-04-12T03:20:50.611Z",
+            "message": {
+                "_id": "69db0f92ff2f204c5ac91840",
+                "text": "Hello",
+                "textLength": 5,
+                "normalizedText": "hello",
+                "normalizedTextLength": 5,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:20:50.611Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "682f6105a0aa98c01bcdc87c",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "682f6105a0aa98c01bcdc87c"
+            },
+            "replyId": "682f6105a0aa98c01bcdc87c"
+        },
+        {
+            "_id": "69db0f92ff2f204c5ac9184b",
+            "type": "message",
+            "timestamp": "2026-04-12T03:20:51.379Z",
+            "message": {
+                "_id": "69db0f92ff2f204c5ac9184b",
+                "text": "Hello. Welcome to z3nbwilliams\n\nIntegration ID:\n6222559b3fc10900f0ff2456\n\n\nplatform conversation ID - 69db0f8bef68ef95de59d383\nIP: {{ip_address}}\nLocale: {{user_locale}}",
+                "textLength": 169,
+                "normalizedText": "hello welcome to z3nbwilliams integration id 6222559b3fc10900f0ff2456 platform conversation id 69db0f8bef68ef95de59d383 ip ipaddress locale userlocale",
+                "normalizedTextLength": 150,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:20:51.379Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "682f6105a0aa98c01bcdc87c",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "682f6105a0aa98c01bcdc87c"
+            },
+            "replyId": "682f6105a0aa98c01bcdc87c"
+        },
+        {
+            "type": "action",
+            "action": {
+                "id": "69969f9cf7cf79655cfc53e3",
+                "task": "getConversation",
+                "sanitize": false,
+                "inputs": [
+                    {
+                        "key": "zen:ticket_field:46819801154459",
+                        "values": [],
+                        "saveAs": "order_number"
+                    },
+                    {
+                        "key": "zen:ticket_field:46819816326043",
+                        "values": [],
+                        "saveAs": "issue_type"
+                    }
+                ],
+                "name": "form details",
+                "target": "sunshine",
+                "dataV2": [
+                    {
+                        "key": "zen:ticket_field:46819801154459",
+                        "value": [],
+                        "saveAs": "order_number"
+                    },
+                    {
+                        "key": "zen:ticket_field:46819816326043",
+                        "value": [],
+                        "saveAs": "issue_type"
+                    }
+                ]
+            },
+            "timestamp": "2026-04-12T03:20:51.558Z",
+            "replyId": "682f6105a0aa98c01bcdc87c",
+            "source": {
+                "type": "node",
+                "replyId": "682f6105a0aa98c01bcdc87c",
+                "nodeId": "69969eb4b402ad9cbed64424"
+            },
+            "_id": "69db0f933b42a4a39ab224f0"
+        },
+        {
+            "_id": "69db0f93ff2f204c5ac91856",
+            "type": "message",
+            "timestamp": "2026-04-12T03:20:51.949Z",
+            "message": {
+                "_id": "69db0f93ff2f204c5ac91856",
+                "text": "Convo Data - {{convo_data}}",
+                "textLength": 27,
+                "normalizedText": "convo data convodata",
+                "normalizedTextLength": 20,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:20:51.949Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "682f6105a0aa98c01bcdc87c",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "682f6105a0aa98c01bcdc87c"
+            },
+            "replyId": "682f6105a0aa98c01bcdc87c"
+        },
+        {
+            "_id": "69db0f93ff2f204c5ac9185e",
+            "type": "message",
+            "timestamp": "2026-04-12T03:20:52.310Z",
+            "message": {
+                "_id": "69db0f93ff2f204c5ac9185e",
+                "text": "Order number {{order_number}}\nIssue type {{issue_type}}",
+                "textLength": 55,
+                "normalizedText": "order number ordernumber issue type issuetype",
+                "normalizedTextLength": 45,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:20:52.310Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "682f6105a0aa98c01bcdc87c",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "682f6105a0aa98c01bcdc87c"
+            },
+            "replyId": "682f6105a0aa98c01bcdc87c"
+        },
+        {
+            "_id": "69db0f94ff2f204c5ac9186e",
+            "type": "message",
+            "timestamp": "2026-04-12T03:20:52.675Z",
+            "message": {
+                "_id": "69db0f94ff2f204c5ac9186e",
+                "text": "Here is your user data:\n\nID: {{user_id}}\n\nExternalID: {{user_external_id}}\n\nGiven name: {{name}}\n\nEmail:  {{user_email}}\n\nLocale: {{locale}}\n\nZendesk ID: {{zendesk_id}}\n\nauthenticated: {{authenticated}}\n\nauthenticatedEmail: {{auth_email}}\n\nsource: {{source}}\n",
+                "textLength": 259,
+                "normalizedText": "here is your user data id userid externalid userexternalid given name name email useremail locale locale zendesk id zendeskid authenticated authenticated authenticatedemail authemail source source ",
+                "normalizedTextLength": 197,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:20:52.675Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "682f6105a0aa98c01bcdc87c",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [
+                    {
+                        "type": "button",
+                        "text": "I'm a customer"
+                    },
+                    {
+                        "type": "button",
+                        "text": "I'm not a customer"
+                    },
+                    {
+                        "type": "button",
+                        "text": "escalate"
+                    },
+                    {
+                        "type": "button",
+                        "text": "Tag test"
+                    },
+                    {
+                        "type": "button",
+                        "text": "Look up"
+                    },
+                    {
+                        "type": "button",
+                        "text": "Get ticket"
+                    },
+                    {
+                        "type": "button",
+                        "text": "direction"
+                    },
+                    {
+                        "type": "button",
+                        "text": "My language"
+                    },
+                    {
+                        "type": "button",
+                        "text": "NOR"
+                    },
+                    {
+                        "type": "button",
+                        "text": "fill out form"
+                    }
+                ],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "682f6105a0aa98c01bcdc87c"
+            },
+            "replyId": "682f6105a0aa98c01bcdc87c"
+        },
+        {
+            "_id": "69db0f9b3d6e06b81af06ec5",
+            "type": "message",
+            "timestamp": "2026-04-12T03:20:59.619Z",
+            "message": {
+                "_id": "69db0f9b3d6e06b81af06ec5",
+                "text": "NOR",
+                "textLength": 3,
+                "normalizedText": "nor",
+                "normalizedTextLength": 3,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:20:59.619Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "eus",
+                        "confidence": 0.2511371374130249
+                    },
+                    {
+                        "language": "slv",
+                        "confidence": 0.18464702367782593
+                    },
+                    {
+                        "language": "lit",
+                        "confidence": 0.11690729856491089
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "eus",
+                    "confidence": 0.2511371374130249
+                },
+                "platform": "sunshine",
+                "isButtonClick": true,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "inferenceReasoning": "The user selected NOR from a menu of options, which appears to be a custom flow step or routing choice unrelated to any of the predefined use cases such as ticket actions, language change, or security concerns. Since NOR is not defined in the use case list and there is no additional context, this falls outside the given use case set and requires a new out-of-scope name.\nUse case Suggestion: Select NOR option from menu",
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "confidence": "1"
+            }
+        },
+        {
+            "type": "action",
+            "action": {
+                "id": "697d3c35b7e9684a6413c560",
+                "task": "set",
+                "sanitize": false,
+                "inputs": [
+                    {
+                        "key": "active_language",
+                        "values": [
+                            "nor"
+                        ]
+                    }
+                ],
+                "name": "change to nor",
+                "target": "conversation",
+                "dataV2": [
+                    {
+                        "key": "active_language",
+                        "value": [
+                            "nor"
+                        ]
+                    }
+                ]
+            },
+            "timestamp": "2026-04-12T03:20:59.636Z",
+            "replyId": "682f6105a0aa98c01bcdc87c",
+            "source": {
+                "type": "node",
+                "replyId": "682f6105a0aa98c01bcdc87c",
+                "nodeId": "698cd9c7f63b7334bc6fe77b"
+            },
+            "_id": "69db0f9b3b42a4a39ab22526"
+        },
+        {
+            "_id": "69db0f9b3d6e06b81af06ef4",
+            "type": "message",
+            "timestamp": "2026-04-12T03:21:00.107Z",
+            "message": {
+                "_id": "69db0f9b3d6e06b81af06ef4",
+                "text": "Hei! Hvordan går det?\nActive language - nor",
+                "textLength": 43,
+                "normalizedText": "hei hvordan går det active language nor",
+                "normalizedTextLength": 39,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:21:00.107Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "697d36e0167231f326d13b2d",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "697d36e0167231f326d13b2d"
+            },
+            "replyId": "697d36e0167231f326d13b2d"
+        },
+        {
+            "_id": "69db0fbaccee754ff312dcf1",
+            "type": "message",
+            "timestamp": "2026-04-12T03:21:30.583Z",
+            "message": {
+                "_id": "69db0fbaccee754ff312dcf1",
+                "text": "How would you rate your experience?",
+                "textLength": 35,
+                "normalizedText": "how would you rate your experience",
+                "normalizedTextLength": 34,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:21:30.583Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "697d36e0167231f326d13b51",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [
+                    {
+                        "type": "button",
+                        "text": "😡"
+                    },
+                    {
+                        "type": "button",
+                        "text": "🙁"
+                    },
+                    {
+                        "type": "button",
+                        "text": "😐"
+                    },
+                    {
+                        "type": "button",
+                        "text": "🙂"
+                    },
+                    {
+                        "type": "button",
+                        "text": "😍"
+                    },
+                    {
+                        "type": "button",
+                        "text": "Not now"
+                    }
+                ],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "697d36e0167231f326d13b51"
+            },
+            "replyId": "697d36e0167231f326d13b51"
+        },
+        {
+            "_id": "69db0fc6ff2f204c5ac91ae5",
+            "type": "message",
+            "timestamp": "2026-04-12T03:21:42.254Z",
+            "message": {
+                "_id": "69db0fc6ff2f204c5ac91ae5",
+                "text": "Jeg må søke etter en Zendesk-bruker",
+                "textLength": 35,
+                "normalizedText": "jeg må søke etter en zendeskbruker",
+                "normalizedTextLength": 34,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:21:42.254Z",
+                "isResponse": false,
+                "type": "automation",
+                "confidence": "1",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [
+                        {
+                            "created": "2026-04-08T09:25:13.980Z",
+                            "value": "69cc885f1a5070080b6a984c",
+                            "annotator": "bossai",
+                            "confidence": "1",
+                            "blocked": false
+                        }
+                    ],
+                    "isIntentAIAnnotated": true,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "value": "69cc885f1a5070080b6a984c",
+                        "annotator": "bossai",
+                        "confidence": "1",
+                        "blocked": false
+                    },
+                    "tokens": [],
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "nor",
+                        "confidence": 1
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "nor",
+                    "confidence": 1
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "inferenceReasoning": "The user explicitly states that they must search for a Zendesk user. Among the listed use cases, Zendesk User Lookup precisely matches a request to look up a Zendesk user. There is no ambiguity or overlap with other use cases such as general lookup or ticket-related actions, since Zendesk is mentioned directly.",
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db0fc61437f93c0738e896"
+                },
+                "predictedIntent": "69cc885f1a5070080b6a984c"
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user explicitly stated that they need to search for a Zendesk user, which directly matches the 'Zendesk User Lookup' intent in the catalog. There is no ambiguity or need for clarification, and it is a single, clear request.",
+                "confidentTask": {
+                    "id": "69cc885f1a5070080b6a984c",
+                    "name": "Zendesk User Lookup",
+                    "description": "Customer request to lookup a Zendesk User"
+                },
+                "detectedTasks": [
+                    {
+                        "id": "69cc885f1a5070080b6a984c",
+                        "name": "Zendesk User Lookup",
+                        "description": "Customer request to lookup a Zendesk User"
+                    }
+                ],
+                "unverbalizedResponse": "I understand you want to search for a Zendesk user. This will be handled.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:21:43.541Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db0fc7191ada4c6a765c92"
+        },
+        {
+            "type": "procedureTriggered",
+            "procedureTriggered": {
+                "procedureId": "69cc88da5f732e678758a7ee",
+                "procedureType": "intent",
+                "intentId": "69cc885f1a5070080b6a984c"
+            },
+            "timestamp": "2026-04-12T03:21:43.608Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db0fc720a03f7353b1af47"
+        },
+        {
+            "_id": "69db0fc9f97a69cd78f455fb",
+            "type": "message",
+            "timestamp": "2026-04-12T03:21:46.063Z",
+            "message": {
+                "_id": "69db0fc9f97a69cd78f455fb",
+                "text": "Kan du vennligst oppgi e-postadressen din slik at jeg kan gjøre oppslaget?",
+                "textLength": 74,
+                "normalizedText": "kan du vennligst oppgi epostadressen din slik at jeg kan gjøre oppslaget",
+                "normalizedTextLength": 72,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:21:46.063Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "reasoning": "Previous step was Start and completed successfully. Next step is 2 which is a Prompt.",
+                "rawResponse": "Kan du oppgi e-postadressen din for oppslaget?",
+                "customInstructions": [
+                    {
+                        "id": "69b17c50e8e93cc5ed8d0f8f",
+                        "name": "British English",
+                        "instruction": "ALWAYS reply using a British English.",
+                        "_id": "69db0fca1437f93c0738e959"
+                    },
+                    {
+                        "id": "69812024a2cfe85895d73d4b",
+                        "name": "Format period",
+                        "instruction": "Never append a colon character to a period character.",
+                        "_id": "69db0fca1437f93c0738e95a"
+                    },
+                    {
+                        "id": "698b7e01d1a916cb63be0035",
+                        "name": "knowledge source",
+                        "instruction": "Always trigger the Collect BSAT reply when an end user sends a reply after the AI Agent shares a knowledge source answer.",
+                        "_id": "69db0fca1437f93c0738e95b"
+                    },
+                    {
+                        "id": "69711c4485fc0cc05aea35ab",
+                        "name": "mobile",
+                        "instruction": "If a customer asks how to download the Playtomic Manager app to use on their mobile device or if there is a Playtomic Manager app, inform the customer that it does not exists.",
+                        "_id": "69db0fca1437f93c0738e95c"
+                    }
+                ],
+                "botPersonality": {
+                    "botName": "Botty",
+                    "companyName": "z3nbwilliams",
+                    "tone": "professional",
+                    "toneDescription": "",
+                    "answerLength": "short",
+                    "pronounFormality": [
+                        {
+                            "language": "fra",
+                            "formality": "",
+                            "_id": "69db0fca1437f93c0738e95d"
+                        },
+                        {
+                            "language": "por",
+                            "formality": "",
+                            "_id": "69db0fca1437f93c0738e95e"
+                        }
+                    ]
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "procedureStepId": "2",
+                "procedureSubFlowName": "Collect Email and Lookup Zendesk User",
+                "procedureExecutionId": "4e09894e-2320-47ec-82f4-ba7eafb3dbc3",
+                "procedureId": "69cc88da5f732e678758a7ee",
+                "intentId": "69cc885f1a5070080b6a984c",
+                "botMessageSource": "procedureExecution",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node"
+            }
+        },
+        {
+            "type": "procedureResponseGenerated",
+            "procedureResponseGenerated": {
+                "procedureId": "69cc88da5f732e678758a7ee",
+                "procedureType": "intent",
+                "reasoning": "Previous step was Start and completed successfully. Next step is 2 which is a Prompt.",
+                "rawResponses": []
+            },
+            "timestamp": "2026-04-12T03:21:46.082Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db0fca20a03f7353b1af65"
+        },
+        {
+            "_id": "69db0fe641c0faa3d32492e6",
+            "type": "message",
+            "timestamp": "2026-04-12T03:22:14.187Z",
+            "message": {
+                "_id": "69db0fe641c0faa3d32492e6",
+                "text": "<EMAIL>",
+                "textLength": 7,
+                "normalizedText": "email",
+                "normalizedTextLength": 5,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:22:14.187Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [
+                    {
+                        "name": "email",
+                        "value": "<email>",
+                        "_id": "69db0fe61437f93c0738ec9a"
+                    }
+                ],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "ita",
+                        "confidence": 0.4349152445793152
+                    },
+                    {
+                        "language": "spa",
+                        "confidence": 0.26471516489982605
+                    },
+                    {
+                        "language": "por",
+                        "confidence": 0.13913275301456451
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "ita",
+                    "confidence": 0.4349152445793152
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db0fe61437f93c0738ec9c"
+                }
+            }
+        },
+        {
+            "type": "apiIntegration",
+            "apiIntegration": {
+                "integrationId": "69cc8710ca33c35e5571ce7f",
+                "scenarioId": "69cc8710ca33c35e5571ce7d",
+                "scenarioName": "Success",
+                "scenarioType": "normal",
+                "responseCode": "200",
+                "requestParameters": [
+                    {
+                        "id": "69cc873d58bf9c3c5b01af8d",
+                        "name": "email",
+                        "type": "string",
+                        "optional": false,
+                        "value": "lalo@lalo.com"
+                    }
+                ],
+                "variableMappings": [
+                    {
+                        "name": "user_tags",
+                        "value": [
+                            "overseer",
+                            "cmod",
+                            "only_ai",
+                            "project_manager",
+                            "free"
+                        ],
+                        "sanitize": false
+                    }
+                ]
+            },
+            "timestamp": "2026-04-12T03:22:18.530Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db0fea191ada4c6a765ec9"
+        },
+        {
+            "_id": "69db0feed3615bccc5202627",
+            "type": "message",
+            "timestamp": "2026-04-12T03:22:22.780Z",
+            "message": {
+                "_id": "69db0feed3615bccc5202627",
+                "text": "Følgende brukertagger er funnet for e-posten <EMAIL>: overseer, cmod, only_ai, project_manager, free.",
+                "textLength": 101,
+                "normalizedText": "følgende brukertagger er funnet for eposten email overseer cmod onlyai projectmanager free",
+                "normalizedTextLength": 90,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:22:22.780Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "reasoning": "The last executed step was step 4, which was a CallAPI block for 'Zendesk User lookup'. According to the flow, the next step is step 5, which is an Output block that instructs to display all user tags returned by the lookup (from parameter user_tags) to the user. The session parameters now include 'user_tags', so I can proceed to step 5.",
+                "rawResponse": "Følgende brukertagger er funnet for e-posten lalo@lalo.com: overseer, cmod, only_ai, project_manager, free.",
+                "customInstructions": [
+                    {
+                        "id": "69b17c50e8e93cc5ed8d0f8f",
+                        "name": "British English",
+                        "instruction": "ALWAYS reply using a British English.",
+                        "_id": "69db0fee1437f93c0738ed83"
+                    },
+                    {
+                        "id": "69812024a2cfe85895d73d4b",
+                        "name": "Format period",
+                        "instruction": "Never append a colon character to a period character.",
+                        "_id": "69db0fee1437f93c0738ed84"
+                    },
+                    {
+                        "id": "698b7e01d1a916cb63be0035",
+                        "name": "knowledge source",
+                        "instruction": "Always trigger the Collect BSAT reply when an end user sends a reply after the AI Agent shares a knowledge source answer.",
+                        "_id": "69db0fee1437f93c0738ed85"
+                    },
+                    {
+                        "id": "69711c4485fc0cc05aea35ab",
+                        "name": "mobile",
+                        "instruction": "If a customer asks how to download the Playtomic Manager app to use on their mobile device or if there is a Playtomic Manager app, inform the customer that it does not exists.",
+                        "_id": "69db0fee1437f93c0738ed86"
+                    }
+                ],
+                "botPersonality": {
+                    "botName": "Botty",
+                    "companyName": "z3nbwilliams",
+                    "tone": "professional",
+                    "toneDescription": "",
+                    "answerLength": "short",
+                    "pronounFormality": [
+                        {
+                            "language": "fra",
+                            "formality": "",
+                            "_id": "69db0fee1437f93c0738ed87"
+                        },
+                        {
+                            "language": "por",
+                            "formality": "",
+                            "_id": "69db0fee1437f93c0738ed88"
+                        }
+                    ]
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "procedureStepId": "5",
+                "procedureSubFlowName": "Collect Email and Lookup Zendesk User",
+                "procedureExecutionId": "4e09894e-2320-47ec-82f4-ba7eafb3dbc3",
+                "procedureId": "69cc88da5f732e678758a7ee",
+                "intentId": "69cc885f1a5070080b6a984c",
+                "botMessageSource": "procedureExecution",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node"
+            }
+        },
+        {
+            "type": "procedureFinished",
+            "procedureFinished": {
+                "procedureId": "69cc88da5f732e678758a7ee",
+                "procedureType": "intent",
+                "intentId": "69cc885f1a5070080b6a984c",
+                "reasoning": "Reasoning: Jeg har nå gjennomført alle stegene i flyten: (2) Spurt om e-post, (3) lagret e-post, (4) gjort Zendesk-oppslag, og (5) vist brukertagger til brukeren. Det finnes ingen flere subflows eller blokker igjen i denne prosedyren. Dermed er flyten fullført og det er ikke flere handlinger som gjenstår.\nFinish Reasoning: Alle nødvendige steg og subflows er gjennomført. Ingen flere blokker eller subflows gjenstår. Prosedyren er dermed fullført."
+            },
+            "timestamp": "2026-04-12T03:22:24.348Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db0ff0191ada4c6a765f23"
+        },
+        {
+            "type": "procedureResponseGenerated",
+            "procedureResponseGenerated": {
+                "procedureId": "69cc88da5f732e678758a7ee",
+                "procedureType": "intent",
+                "reasoning": "Reasoning: Jeg har nå gjennomført alle stegene i flyten: (2) Spurt om e-post, (3) lagret e-post, (4) gjort Zendesk-oppslag, og (5) vist brukertagger til brukeren. Det finnes ingen flere subflows eller blokker igjen i denne prosedyren. Dermed er flyten fullført og det er ikke flere handlinger som gjenstår.\nFinish Reasoning: Alle nødvendige steg og subflows er gjennomført. Ingen flere blokker eller subflows gjenstår. Prosedyren er dermed fullført.",
+                "rawResponses": []
+            },
+            "timestamp": "2026-04-12T03:22:24.394Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db0ff020a03f7353b1b413"
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user has previously requested a Zendesk user lookup, which has been completed. Now, I need to determine if the user has any new intentions or requests. Since the user's current intention is not clear, I will ask for clarification.",
+                "detectedTasks": [],
+                "unverbalizedResponse": "Do you have any new requests or intentions that I can assist you with?",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:22:28.900Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db0ff4191ada4c6a765f86"
+        },
+        {
+            "_id": "69db0ff441c0faa3d32495ca",
+            "type": "message",
+            "timestamp": "2026-04-12T03:22:29.421Z",
+            "message": {
+                "_id": "69db0ff441c0faa3d32495ca",
+                "text": "Har du noen nye forespørsler eller ønsker jeg kan hjelpe deg med?",
+                "textLength": 65,
+                "normalizedText": "har du noen nye forespørsler eller ønsker jeg kan hjelpe deg med",
+                "normalizedTextLength": 64,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:22:29.421Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "reasoning": "The user has previously requested a Zendesk user lookup, which has been completed. Now, I need to determine if the user has any new intentions or requests. Since the user's current intention is not clear, I will ask for clarification.",
+                "rawResponse": "Do you have any new requests or intentions that I can assist you with?",
+                "customInstructions": [
+                    {
+                        "id": "69b17c50e8e93cc5ed8d0f8f",
+                        "name": "British English",
+                        "instruction": "ALWAYS reply using a British English.",
+                        "_id": "69db0ff51437f93c0738ee53"
+                    },
+                    {
+                        "id": "69812024a2cfe85895d73d4b",
+                        "name": "Format period",
+                        "instruction": "Never append a colon character to a period character.",
+                        "_id": "69db0ff51437f93c0738ee54"
+                    },
+                    {
+                        "id": "698b7e01d1a916cb63be0035",
+                        "name": "knowledge source",
+                        "instruction": "Always trigger the Collect BSAT reply when an end user sends a reply after the AI Agent shares a knowledge source answer.",
+                        "_id": "69db0ff51437f93c0738ee55"
+                    },
+                    {
+                        "id": "69711c4485fc0cc05aea35ab",
+                        "name": "mobile",
+                        "instruction": "If a customer asks how to download the Playtomic Manager app to use on their mobile device or if there is a Playtomic Manager app, inform the customer that it does not exists.",
+                        "_id": "69db0ff51437f93c0738ee56"
+                    }
+                ],
+                "botPersonality": {
+                    "botName": "Botty",
+                    "companyName": "z3nbwilliams",
+                    "businessProfile": "We are the best botty.",
+                    "tone": "professional",
+                    "toneDescription": "",
+                    "answerLength": "short",
+                    "pronounFormality": [
+                        {
+                            "language": "fra",
+                            "formality": "formal",
+                            "_id": "69db0ff51437f93c0738ee57"
+                        },
+                        {
+                            "language": "por",
+                            "formality": "formal",
+                            "_id": "69db0ff51437f93c0738ee58"
+                        }
+                    ]
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "taskIdentification",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node"
+            }
+        },
+        {
+            "_id": "69db1009ff2f204c5ac9227c",
+            "type": "message",
+            "timestamp": "2026-04-12T03:22:49.860Z",
+            "message": {
+                "_id": "69db1009ff2f204c5ac9227c",
+                "text": "Hvem er Max Brooks",
+                "textLength": 18,
+                "normalizedText": "hvem er max brooks",
+                "normalizedTextLength": 18,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:22:49.860Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [],
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db10091437f93c0738f3e3"
+                }
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user is asking for information about Max Brooks, which is not covered by any specific intent in the catalog. Therefore, a search action is appropriate to find the relevant information.",
+                "detectedTasks": [],
+                "unverbalizedResponse": "Vennligst vent mens jeg finner informasjonen du trenger.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:22:53.810Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db100d20a03f7353b1bbb0"
+        },
+        {
+            "type": "procedureTriggered",
+            "procedureTriggered": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge"
+            },
+            "timestamp": "2026-04-12T03:22:53.862Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db100d20a03f7353b1bbb4"
+        },
+        {
+            "type": "knowledgeSearchTriggered",
+            "knowledgeSearch": {
+                "reasoning": "Brukerens spørsmål er \"Hvem er Max Brooks?\". I den eksterne konteksten finnes det en detaljert biografi om Max Brooks i artikkel 1. Her beskrives han som en amerikansk forfatter, manusforfatter og foredragsholder, kjent for sine verk innen horror og spekulativ fiksjon, spesielt \"World War Z\" og \"The Zombie Survival Guide\". Det gis også informasjon om hans bakgrunn, familie, utdanning, gjennombrudd, andre verk og hans innflytelse. Ingen andre artikler i konteksten inneholder relevant informasjon om Max Brooks. Jeg er derfor helt sikker på at konteksten gir et fullstendig og presist svar på spørsmålet.",
+                "retrievedArticles": [
+                    {
+                        "kbName": "Z3nbwill",
+                        "kbSourceType": "zendesk",
+                        "title": "ScanWatch - Die von meiner Uhr aufgezeichneten Schritte scheinen nicht genau zu sein. Was muss ich tun?",
+                        "url": "https://support1.bwill.dev/hc/en-us/articles/37598134560283-ScanWatch-Die-von-meiner-Uhr-aufgezeichneten-Schritte-scheinen-nicht-genau-zu-sein-Was-muss-ich-tun"
+                    }
+                ],
+                "expandedQuestion": "Hvem er Max Brooks?"
+            },
+            "timestamp": "2026-04-12T03:22:59.938Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db10131437f93c0738f503"
+        },
+        {
+            "_id": "69db1013edb40e4395e122e9",
+            "type": "message",
+            "timestamp": "2026-04-12T03:23:00.356Z",
+            "message": {
+                "_id": "69db1013edb40e4395e122e9",
+                "text": "Max Brooks er en amerikansk forfatter og foredragsholder, kjent for \"World War Z\" og \"The Zombie Survival Guide\". Han bruker zombier for å utforske samfunn og politikk, og har hatt stor innflytelse på moderne horror.\n\nKilder:\n- [ScanWatch - Die von meiner Uhr aufgezeichneten Schritte scheinen nicht genau zu sein. Was muss ich tun?](https://support1.bwill.dev/hc/en-us/articles/37598134560283-ScanWatch-Die-von-meiner-Uhr-aufgezeichneten-Schritte-scheinen-nicht-genau-zu-sein-Was-muss-ich-tun)",
+                "textLength": 494,
+                "normalizedText": "max brooks er en amerikansk forfatter og foredragsholder kjent for world war z og the zombie survival guide han bruker zombier for å utforske samfunn og politikk og har hatt stor innflytelse på moderne horror kilder scanwatch die von meiner uhr aufgezeichneten schritte scheinen nicht genau zu sein was muss ich tunhttpssupport1bwilldevhcenusarticles37598134560283scanwatchdievonmeineruhraufgezeichnetenschrittescheinennichtgenauzuseinwasmussichtun",
+                "normalizedTextLength": 448,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:23:00.356Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "reasoning": "Brukerens spørsmål er \"Hvem er Max Brooks?\". I den eksterne konteksten finnes det en detaljert biografi om Max Brooks i artikkel 1. Her beskrives han som en amerikansk forfatter, manusforfatter og foredragsholder, kjent for sine verk innen horror og spekulativ fiksjon, spesielt \"World War Z\" og \"The Zombie Survival Guide\". Det gis også informasjon om hans bakgrunn, familie, utdanning, gjennombrudd, andre verk og hans innflytelse. Ingen andre artikler i konteksten inneholder relevant informasjon om Max Brooks. Jeg er derfor helt sikker på at konteksten gir et fullstendig og presist svar på spørsmålet.",
+                "rawResponse": "Max Brooks er en amerikansk forfatter, manusforfatter og foredragsholder, mest kjent for bøkene \"World War Z\" og \"The Zombie Survival Guide\". Han er sønn av Mel Brooks og Anne Bancroft, og har gjort seg bemerket ved å bruke zombier som ramme for å utforske samfunn, politikk og beredskap. Hans verk har hatt stor innflytelse på moderne horror og spekulativ fiksjon.",
+                "customInstructions": [
+                    {
+                        "id": "69b17c50e8e93cc5ed8d0f8f",
+                        "name": "British English",
+                        "instruction": "ALWAYS reply using a British English.",
+                        "_id": "69db10141437f93c0738f508"
+                    },
+                    {
+                        "id": "69812024a2cfe85895d73d4b",
+                        "name": "Format period",
+                        "instruction": "Never append a colon character to a period character.",
+                        "_id": "69db10141437f93c0738f509"
+                    },
+                    {
+                        "id": "698b7e01d1a916cb63be0035",
+                        "name": "knowledge source",
+                        "instruction": "Always trigger the Collect BSAT reply when an end user sends a reply after the AI Agent shares a knowledge source answer.",
+                        "_id": "69db10141437f93c0738f50a"
+                    },
+                    {
+                        "id": "69711c4485fc0cc05aea35ab",
+                        "name": "mobile",
+                        "instruction": "If a customer asks how to download the Playtomic Manager app to use on their mobile device or if there is a Playtomic Manager app, inform the customer that it does not exists.",
+                        "_id": "69db10141437f93c0738f50b"
+                    }
+                ],
+                "botPersonality": {
+                    "botName": "Botty",
+                    "companyName": "z3nbwilliams",
+                    "tone": "professional",
+                    "toneDescription": "",
+                    "answerLength": "short",
+                    "pronounFormality": [
+                        {
+                            "language": "fra",
+                            "formality": "",
+                            "_id": "69db10141437f93c0738f50c"
+                        },
+                        {
+                            "language": "por",
+                            "formality": "",
+                            "_id": "69db10141437f93c0738f50d"
+                        }
+                    ]
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "procedureStepId": "3",
+                "procedureSubFlowName": "Share knowledge answer",
+                "procedureExecutionId": "46536ba3-b5b9-4111-98d6-fcc8774a6eb7",
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "botMessageSource": "rag",
+                "expandedQuestion": "Hvem er Max Brooks og hva er han kjent for?",
+                "ragResponse": "Max Brooks er en amerikansk forfatter og foredragsholder, kjent for \"World War Z\" og \"The Zombie Survival Guide\". Han bruker zombier for å utforske samfunn og politikk, og har hatt stor innflytelse på moderne horror.\n\nKilder:\n- [ScanWatch - Die von meiner Uhr aufgezeichneten Schritte scheinen nicht genau zu sein. Was muss ich tun?](https://support1.bwill.dev/hc/en-us/articles/37598134560283-ScanWatch-Die-von-meiner-Uhr-aufgezeichneten-Schritte-scheinen-nicht-genau-zu-sein-Was-muss-ich-tun)",
+                "kbMetaData": [
+                    {
+                        "kbName": "Z3nbwill",
+                        "kbSourceType": "zendesk",
+                        "title": "ScanWatch - Die von meiner Uhr aufgezeichneten Schritte scheinen nicht genau zu sein. Was muss ich tun?",
+                        "url": "https://support1.bwill.dev/hc/en-us/articles/37598134560283-ScanWatch-Die-von-meiner-Uhr-aufgezeichneten-Schritte-scheinen-nicht-genau-zu-sein-Was-muss-ich-tun",
+                        "chunks": []
+                    }
+                ],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node"
+            }
+        },
+        {
+            "type": "procedureFinished",
+            "procedureFinished": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Reasoning: The KnowledgeTask at step 3 was executed and the outcome was SUFFICIENT, meaning the user's question was answered with information from the knowledge base. According to the flow, if the KnowledgeTask is sufficient, the sufficient_path is null, so we should continue to the next step in the containing flow. However, there are no further steps defined after step 3 in the only subflow. Therefore, the flow is complete.\nFinish Reasoning: All required steps and subflows have been executed. The KnowledgeTask was handled, and since there are no more steps or subflows, the flow is finished."
+            },
+            "timestamp": "2026-04-12T03:23:01.808Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db1015191ada4c6a7667f3"
+        },
+        {
+            "type": "procedureResponseGenerated",
+            "procedureResponseGenerated": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Reasoning: The KnowledgeTask at step 3 was executed and the outcome was SUFFICIENT, meaning the user's question was answered with information from the knowledge base. According to the flow, if the KnowledgeTask is sufficient, the sufficient_path is null, so we should continue to the next step in the containing flow. However, there are no further steps defined after step 3 in the only subflow. Therefore, the flow is complete.\nFinish Reasoning: All required steps and subflows have been executed. The KnowledgeTask was handled, and since there are no more steps or subflows, the flow is finished.",
+                "rawResponses": []
+            },
+            "timestamp": "2026-04-12T03:23:01.852Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db101520a03f7353b1bc3c"
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user has previously asked about a Zendesk user and Max Brooks. Now, I need to check if the user has any new intentions or if they need further clarification on a previous topic.",
+                "detectedTasks": [],
+                "unverbalizedResponse": "Do you have any new intentions or need further clarification on a previous topic?",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:23:05.751Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db101920a03f7353b1bf89"
+        },
+        {
+            "_id": "69db1019ff2f204c5ac92297",
+            "type": "message",
+            "timestamp": "2026-04-12T03:23:06.166Z",
+            "message": {
+                "_id": "69db1019ff2f204c5ac92297",
+                "text": "Har du nye ønsker, eller trenger du ytterligere avklaring om et tidligere tema?",
+                "textLength": 79,
+                "normalizedText": "har du nye ønsker eller trenger du ytterligere avklaring om et tidligere tema",
+                "normalizedTextLength": 77,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:23:06.166Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "reasoning": "The user has previously asked about a Zendesk user and Max Brooks. Now, I need to check if the user has any new intentions or if they need further clarification on a previous topic.",
+                "rawResponse": "Do you have any new intentions or need further clarification on a previous topic?",
+                "customInstructions": [
+                    {
+                        "id": "69b17c50e8e93cc5ed8d0f8f",
+                        "name": "British English",
+                        "instruction": "ALWAYS reply using a British English.",
+                        "_id": "69db101a20a03f7353b1bf95"
+                    },
+                    {
+                        "id": "69812024a2cfe85895d73d4b",
+                        "name": "Format period",
+                        "instruction": "Never append a colon character to a period character.",
+                        "_id": "69db101a20a03f7353b1bf96"
+                    },
+                    {
+                        "id": "698b7e01d1a916cb63be0035",
+                        "name": "knowledge source",
+                        "instruction": "Always trigger the Collect BSAT reply when an end user sends a reply after the AI Agent shares a knowledge source answer.",
+                        "_id": "69db101a20a03f7353b1bf97"
+                    },
+                    {
+                        "id": "69711c4485fc0cc05aea35ab",
+                        "name": "mobile",
+                        "instruction": "If a customer asks how to download the Playtomic Manager app to use on their mobile device or if there is a Playtomic Manager app, inform the customer that it does not exists.",
+                        "_id": "69db101a20a03f7353b1bf98"
+                    }
+                ],
+                "botPersonality": {
+                    "botName": "Botty",
+                    "companyName": "z3nbwilliams",
+                    "businessProfile": "We are the best botty.",
+                    "tone": "professional",
+                    "toneDescription": "",
+                    "answerLength": "short",
+                    "pronounFormality": [
+                        {
+                            "language": "fra",
+                            "formality": "formal",
+                            "_id": "69db101a20a03f7353b1bf99"
+                        },
+                        {
+                            "language": "por",
+                            "formality": "formal",
+                            "_id": "69db101a20a03f7353b1bf9a"
+                        }
+                    ]
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "taskIdentification",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node"
+            }
+        },
+        {
+            "_id": "69db1029608b0f301a219f62",
+            "type": "message",
+            "timestamp": "2026-04-12T03:23:21.721Z",
+            "message": {
+                "_id": "69db1029608b0f301a219f62",
+                "text": "Hva er Skynet?",
+                "textLength": 14,
+                "normalizedText": "hva er skynet",
+                "normalizedTextLength": 13,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:23:21.721Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "nor",
+                        "confidence": 0.9794003963470459
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "nor",
+                    "confidence": 0.9794003963470459
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db1029191ada4c6a766939"
+                }
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user is asking for information about Skynet, which is not covered by any specific intent in the catalog. Therefore, a search action is appropriate to find the relevant information.",
+                "detectedTasks": [],
+                "unverbalizedResponse": "Vennligst vent mens jeg finner informasjon om Skynet.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:23:25.911Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db102d20a03f7353b1c199"
+        },
+        {
+            "type": "procedureTriggered",
+            "procedureTriggered": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge"
+            },
+            "timestamp": "2026-04-12T03:23:25.972Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db102e20a03f7353b1c1a2"
+        },
+        {
+            "type": "knowledgeSearchTriggered",
+            "knowledgeSearch": {
+                "reasoning": "Insufficient context to answer the question.",
+                "retrievedArticles": [],
+                "expandedQuestion": "Hva er Skynet?"
+            },
+            "timestamp": "2026-04-12T03:23:33.511Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db103520a03f7353b1c22e"
+        },
+        {
+            "type": "procedureFinished",
+            "procedureFinished": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'."
+            },
+            "timestamp": "2026-04-12T03:23:33.567Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db1035191ada4c6a766acc"
+        },
+        {
+            "type": "procedureResponseGenerated",
+            "procedureResponseGenerated": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'.",
+                "rawResponses": []
+            },
+            "timestamp": "2026-04-12T03:23:33.612Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db1035191ada4c6a766ace"
+        },
+        {
+            "_id": "69db1035ccee754ff313031d",
+            "type": "message",
+            "timestamp": "2026-04-12T03:23:33.703Z",
+            "message": {
+                "_id": "69db1035ccee754ff313031d",
+                "text": "",
+                "textLength": 0,
+                "normalizedText": "",
+                "normalizedTextLength": 0,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:23:33.703Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "697d36e0167231f326d13b26",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "697d36e0167231f326d13b26"
+            },
+            "replyId": "697d36e0167231f326d13b26"
+        },
+        {
+            "_id": "69db10ddf26b4467c5f1c84a",
+            "type": "message",
+            "timestamp": "2026-04-12T03:26:21.150Z",
+            "message": {
+                "_id": "69db10ddf26b4467c5f1c84a",
+                "text": "Hva er statusen på billetten?",
+                "textLength": 29,
+                "normalizedText": "hva er statusen på billetten",
+                "normalizedTextLength": 28,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:26:21.150Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [
+                        {
+                            "created": "2026-04-08T09:25:13.980Z",
+                            "value": "69b1986a728e5ad2176ebe0a",
+                            "annotator": "bossai",
+                            "confidence": "1",
+                            "blocked": false
+                        }
+                    ],
+                    "tokens": [],
+                    "isIntentAIAnnotated": true,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "value": "69b1986a728e5ad2176ebe0a",
+                        "annotator": "bossai",
+                        "confidence": "1",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "nor",
+                        "confidence": 0.9516639709472656
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "nor",
+                    "confidence": 0.9516639709472656
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db10e21437f93c073916f2"
+                },
+                "confidence": "1",
+                "predictedIntent": "69b1986a728e5ad2176ebe0a"
+            }
+        },
+        {
+            "_id": "69db10e1061c56a1d3855554",
+            "type": "message",
+            "timestamp": "2026-04-12T03:26:26.169Z",
+            "message": {
+                "_id": "69db10e1061c56a1d3855554",
+                "text": "Jeg forstår at du ønsker å sjekke statusen på billetten din og få informasjon om Skynet. Jeg vil først oppdatere deg på statusen til billetten.",
+                "textLength": 143,
+                "normalizedText": "jeg forstår at du ønsker å sjekke statusen på billetten din og få informasjon om skynet jeg vil først oppdatere deg på statusen til billetten",
+                "normalizedTextLength": 141,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:26:26.169Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "reasoning": "The user has asked two separate questions: one about 'Skynet' and another about the status of a ticket. These are distinct queries that require different actions. The first question about 'Skynet' is an information request that is not covered by the catalog, so it requires a search. The second question about the ticket status matches the 'Ticket Status' intent in the catalog.",
+                "rawResponse": "Jeg forstår at du vil sjekke statusen på billetten din og også vite hva Skynet er. Jeg vil først håndtere billettstatusen din.",
+                "customInstructions": [
+                    {
+                        "id": "69b17c50e8e93cc5ed8d0f8f",
+                        "name": "British English",
+                        "instruction": "ALWAYS reply using a British English.",
+                        "_id": "69db10e21437f93c073916e6"
+                    },
+                    {
+                        "id": "69812024a2cfe85895d73d4b",
+                        "name": "Format period",
+                        "instruction": "Never append a colon character to a period character.",
+                        "_id": "69db10e21437f93c073916e7"
+                    },
+                    {
+                        "id": "698b7e01d1a916cb63be0035",
+                        "name": "knowledge source",
+                        "instruction": "Always trigger the Collect BSAT reply when an end user sends a reply after the AI Agent shares a knowledge source answer.",
+                        "_id": "69db10e21437f93c073916e8"
+                    },
+                    {
+                        "id": "69711c4485fc0cc05aea35ab",
+                        "name": "mobile",
+                        "instruction": "If a customer asks how to download the Playtomic Manager app to use on their mobile device or if there is a Playtomic Manager app, inform the customer that it does not exists.",
+                        "_id": "69db10e21437f93c073916e9"
+                    }
+                ],
+                "botPersonality": {
+                    "botName": "Botty",
+                    "companyName": "z3nbwilliams",
+                    "tone": "professional",
+                    "toneDescription": "",
+                    "answerLength": "concise",
+                    "pronounFormality": [
+                        {
+                            "language": "fra",
+                            "formality": "formal",
+                            "_id": "69db10e21437f93c073916ea"
+                        },
+                        {
+                            "language": "por",
+                            "formality": "formal",
+                            "_id": "69db10e21437f93c073916eb"
+                        }
+                    ]
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "taskIdentification",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node"
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user has asked two separate questions: one about 'Skynet' and another about the status of a ticket. These are distinct queries that require different actions. The first question about 'Skynet' is an information request that is not covered by the catalog, so it requires a search. The second question about the ticket status matches the 'Ticket Status' intent in the catalog.",
+                "confidentTask": {
+                    "id": "69b1986a728e5ad2176ebe0a",
+                    "name": "Ticket Status",
+                    "description": "Customer request status of ticket"
+                },
+                "detectedTasks": [
+                    {
+                        "id": "69b1986a728e5ad2176ebe0a",
+                        "name": "Ticket Status",
+                        "description": "Customer request status of ticket"
+                    }
+                ],
+                "unverbalizedResponse": "Jeg forstår at du vil sjekke statusen på billetten din og også vite hva Skynet er. Jeg vil først håndtere billettstatusen din.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:26:26.181Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db10e2191ada4c6a767a5c"
+        },
+        {
+            "type": "procedureTriggered",
+            "procedureTriggered": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge"
+            },
+            "timestamp": "2026-04-12T03:26:26.323Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db10e220a03f7353b1d965"
+        },
+        {
+            "type": "knowledgeSearchTriggered",
+            "knowledgeSearch": {
+                "reasoning": "Insufficient context to answer the question.",
+                "retrievedArticles": [],
+                "expandedQuestion": "Hva er statusen på billetten min?"
+            },
+            "timestamp": "2026-04-12T03:26:31.240Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db10e720a03f7353b1d9eb"
+        },
+        {
+            "type": "procedureFinished",
+            "procedureFinished": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'."
+            },
+            "timestamp": "2026-04-12T03:26:31.309Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db10e7191ada4c6a767adc"
+        },
+        {
+            "type": "procedureResponseGenerated",
+            "procedureResponseGenerated": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'.",
+                "rawResponses": []
+            },
+            "timestamp": "2026-04-12T03:26:31.354Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db10e720a03f7353b1d9ed"
+        },
+        {
+            "_id": "69db10e76b51d98a867af92a",
+            "type": "message",
+            "timestamp": "2026-04-12T03:26:31.443Z",
+            "message": {
+                "_id": "69db10e76b51d98a867af92a",
+                "text": "",
+                "textLength": 0,
+                "normalizedText": "",
+                "normalizedTextLength": 0,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:26:31.443Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "697d36e0167231f326d13b26",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "697d36e0167231f326d13b26"
+            },
+            "replyId": "697d36e0167231f326d13b26"
+        },
+        {
+            "_id": "69db10fa4588da645218d9b8",
+            "type": "message",
+            "timestamp": "2026-04-12T03:26:50.215Z",
+            "message": {
+                "_id": "69db10fa4588da645218d9b8",
+                "text": "Hva er statusen på billetten?",
+                "textLength": 29,
+                "normalizedText": "hva er statusen på billetten",
+                "normalizedTextLength": 28,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:26:50.215Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "nor",
+                        "confidence": 0.9516639709472656
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "nor",
+                    "confidence": 0.9516639709472656
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db10fa20a03f7353b1dba5"
+                }
+            }
+        },
+        {
+            "_id": "69db10feff2f204c5ac93cbe",
+            "type": "message",
+            "timestamp": "2026-04-12T03:26:55.302Z",
+            "message": {
+                "_id": "69db10feff2f204c5ac93cbe",
+                "text": "Jeg forstår at du ønsker informasjon om Skynet og statusen på billetten din. Jeg vil først søke etter informasjon om Skynet.",
+                "textLength": 124,
+                "normalizedText": "jeg forstår at du ønsker informasjon om skynet og statusen på billetten din jeg vil først søke etter informasjon om skynet",
+                "normalizedTextLength": 122,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:26:55.302Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "reasoning": "The user has asked two questions: one about the status of a ticket and another about Skynet. The ticket status can be matched to the 'Ticket Status' intent from the catalog, while the question about Skynet requires a search as it is not covered by the catalog intents. Since the todo list highlights the search for Skynet, I will handle that first.",
+                "rawResponse": "Jeg forstår at du ønsker informasjon om Skynet og statusen på billetten din. Jeg vil først søke etter informasjon om Skynet.",
+                "customInstructions": [
+                    {
+                        "id": "69b17c50e8e93cc5ed8d0f8f",
+                        "name": "British English",
+                        "instruction": "ALWAYS reply using a British English.",
+                        "_id": "69db10ff191ada4c6a767c5f"
+                    },
+                    {
+                        "id": "69812024a2cfe85895d73d4b",
+                        "name": "Format period",
+                        "instruction": "Never append a colon character to a period character.",
+                        "_id": "69db10ff191ada4c6a767c60"
+                    },
+                    {
+                        "id": "698b7e01d1a916cb63be0035",
+                        "name": "knowledge source",
+                        "instruction": "Always trigger the Collect BSAT reply when an end user sends a reply after the AI Agent shares a knowledge source answer.",
+                        "_id": "69db10ff191ada4c6a767c61"
+                    },
+                    {
+                        "id": "69711c4485fc0cc05aea35ab",
+                        "name": "mobile",
+                        "instruction": "If a customer asks how to download the Playtomic Manager app to use on their mobile device or if there is a Playtomic Manager app, inform the customer that it does not exists.",
+                        "_id": "69db10ff191ada4c6a767c62"
+                    }
+                ],
+                "botPersonality": {
+                    "botName": "Botty",
+                    "companyName": "z3nbwilliams",
+                    "tone": "professional",
+                    "toneDescription": "",
+                    "answerLength": "concise",
+                    "pronounFormality": [
+                        {
+                            "language": "fra",
+                            "formality": "formal",
+                            "_id": "69db10ff191ada4c6a767c63"
+                        },
+                        {
+                            "language": "por",
+                            "formality": "formal",
+                            "_id": "69db10ff191ada4c6a767c64"
+                        }
+                    ]
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "taskIdentification",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node"
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user has asked two questions: one about the status of a ticket and another about Skynet. The ticket status can be matched to the 'Ticket Status' intent from the catalog, while the question about Skynet requires a search as it is not covered by the catalog intents. Since the todo list highlights the search for Skynet, I will handle that first.",
+                "detectedTasks": [],
+                "unverbalizedResponse": "Jeg forstår at du ønsker informasjon om Skynet og statusen på billetten din. Jeg vil først søke etter informasjon om Skynet.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:26:57.997Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db110220a03f7353b1dd3a"
+        },
+        {
+            "type": "procedureTriggered",
+            "procedureTriggered": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge"
+            },
+            "timestamp": "2026-04-12T03:26:58.053Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db11021437f93c07391fff"
+        },
+        {
+            "type": "knowledgeSearchTriggered",
+            "knowledgeSearch": {
+                "reasoning": "Insufficient context to answer the question.",
+                "retrievedArticles": [],
+                "expandedQuestion": "Hva er statusen på billetten tilknyttet e-postadressen lalo@lalo.com?"
+            },
+            "timestamp": "2026-04-12T03:27:04.379Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db11081437f93c073920a3"
+        },
+        {
+            "type": "procedureFinished",
+            "procedureFinished": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'."
+            },
+            "timestamp": "2026-04-12T03:27:04.443Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db110820a03f7353b1de37"
+        },
+        {
+            "type": "procedureResponseGenerated",
+            "procedureResponseGenerated": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'.",
+                "rawResponses": []
+            },
+            "timestamp": "2026-04-12T03:27:04.487Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db110820a03f7353b1de3b"
+        },
+        {
+            "_id": "69db1108061c56a1d3855a7d",
+            "type": "message",
+            "timestamp": "2026-04-12T03:27:04.581Z",
+            "message": {
+                "_id": "69db1108061c56a1d3855a7d",
+                "text": "",
+                "textLength": 0,
+                "normalizedText": "",
+                "normalizedTextLength": 0,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:27:04.581Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "697d36e0167231f326d13b26",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "697d36e0167231f326d13b26"
+            },
+            "replyId": "697d36e0167231f326d13b26"
+        },
+        {
+            "_id": "69db1120e58e952057827600",
+            "type": "message",
+            "timestamp": "2026-04-12T03:27:28.943Z",
+            "message": {
+                "_id": "69db1120e58e952057827600",
+                "text": "Hva er statusen på billetten?",
+                "textLength": 29,
+                "normalizedText": "hva er statusen på billetten",
+                "normalizedTextLength": 28,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:27:28.943Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [
+                        {
+                            "created": "2026-04-08T09:25:13.980Z",
+                            "value": "69b1986a728e5ad2176ebe0a",
+                            "annotator": "bossai",
+                            "confidence": "1",
+                            "blocked": false
+                        }
+                    ],
+                    "tokens": [],
+                    "isIntentAIAnnotated": true,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "value": "69b1986a728e5ad2176ebe0a",
+                        "annotator": "bossai",
+                        "confidence": "1",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "nor",
+                        "confidence": 0.9516639709472656
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "nor",
+                    "confidence": 0.9516639709472656
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db11231437f93c07392486"
+                },
+                "confidence": "1",
+                "predictedIntent": "69b1986a728e5ad2176ebe0a"
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user has repeatedly asked for the status of their ticket, which directly matches the 'Ticket Status' intent in the catalog. This is also the highlighted task in the todo list, indicating it should be handled next.",
+                "confidentTask": {
+                    "id": "69b1986a728e5ad2176ebe0a",
+                    "name": "Ticket Status",
+                    "description": "Customer request status of ticket"
+                },
+                "detectedTasks": [
+                    {
+                        "id": "69b1986a728e5ad2176ebe0a",
+                        "name": "Ticket Status",
+                        "description": "Customer request status of ticket"
+                    }
+                ],
+                "unverbalizedResponse": "Jeg vil sjekke statusen på billetten din nå.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:27:31.678Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db1123191ada4c6a767f38"
+        },
+        {
+            "type": "procedureTriggered",
+            "procedureTriggered": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge"
+            },
+            "timestamp": "2026-04-12T03:27:32.141Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db112420a03f7353b1e20f"
+        },
+        {
+            "type": "knowledgeSearchTriggered",
+            "knowledgeSearch": {
+                "reasoning": "Insufficient context to answer the question.",
+                "retrievedArticles": [],
+                "expandedQuestion": "Hva er statusen på min billett?"
+            },
+            "timestamp": "2026-04-12T03:27:37.903Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db112920a03f7353b1e291"
+        },
+        {
+            "type": "procedureFinished",
+            "procedureFinished": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'."
+            },
+            "timestamp": "2026-04-12T03:27:37.988Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db112a1437f93c0739259a"
+        },
+        {
+            "type": "procedureResponseGenerated",
+            "procedureResponseGenerated": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'.",
+                "rawResponses": []
+            },
+            "timestamp": "2026-04-12T03:27:38.032Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db112a20a03f7353b1e293"
+        },
+        {
+            "_id": "69db112a41c0faa3d324ca10",
+            "type": "message",
+            "timestamp": "2026-04-12T03:27:38.178Z",
+            "message": {
+                "_id": "69db112a41c0faa3d324ca10",
+                "text": "",
+                "textLength": 0,
+                "normalizedText": "",
+                "normalizedTextLength": 0,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:27:38.178Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "697d36e0167231f326d13b26",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "697d36e0167231f326d13b26"
+            },
+            "replyId": "697d36e0167231f326d13b26"
+        },
+        {
+            "_id": "69db117ecab708d27c5d87d3",
+            "type": "message",
+            "timestamp": "2026-04-12T03:29:02.696Z",
+            "message": {
+                "_id": "69db117ecab708d27c5d87d3",
+                "text": "Hva er statusen på billetten?",
+                "textLength": 29,
+                "normalizedText": "hva er statusen på billetten",
+                "normalizedTextLength": 28,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:29:02.696Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [
+                        {
+                            "created": "2026-04-08T09:24:38.913Z",
+                            "value": "69b1986a728e5ad2176ebe0a",
+                            "annotator": "bossai",
+                            "confidence": "1",
+                            "blocked": false
+                        }
+                    ],
+                    "tokens": [],
+                    "isIntentAIAnnotated": true,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "value": "69b1986a728e5ad2176ebe0a",
+                        "annotator": "bossai",
+                        "confidence": "1",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "nor",
+                        "confidence": 0.9516639709472656
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "nor",
+                    "confidence": 0.9516639709472656
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db118020a03f7353b1f85c"
+                },
+                "confidence": "1",
+                "predictedIntent": "69b1986a728e5ad2176ebe0a"
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user has repeatedly asked for the status of their ticket, which directly matches the 'Ticket Status' intent in the catalog. There is no need for clarification or additional searches as the request is clear and specific.",
+                "confidentTask": {
+                    "id": "69b1986a728e5ad2176ebe0a",
+                    "name": "Ticket Status",
+                    "description": "Customer request status of ticket"
+                },
+                "detectedTasks": [
+                    {
+                        "id": "69b1986a728e5ad2176ebe0a",
+                        "name": "Ticket Status",
+                        "description": "Customer request status of ticket"
+                    }
+                ],
+                "unverbalizedResponse": "Jeg forstår at du ønsker å vite statusen på billetten din. Dette vil bli håndtert.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:29:04.745Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db11801437f93c0739359e"
+        },
+        {
+            "type": "procedureTriggered",
+            "procedureTriggered": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge"
+            },
+            "timestamp": "2026-04-12T03:29:04.871Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db1181191ada4c6a7688ce"
+        },
+        {
+            "type": "knowledgeSearchTriggered",
+            "knowledgeSearch": {
+                "reasoning": "Insufficient context to answer the question.",
+                "retrievedArticles": [],
+                "expandedQuestion": "Hva er statusen på min billett?"
+            },
+            "timestamp": "2026-04-12T03:29:09.745Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db11851437f93c0739363b"
+        },
+        {
+            "type": "procedureFinished",
+            "procedureFinished": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'."
+            },
+            "timestamp": "2026-04-12T03:29:09.805Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db1185191ada4c6a768907"
+        },
+        {
+            "type": "procedureResponseGenerated",
+            "procedureResponseGenerated": {
+                "procedureId": "69ba99b681ea430833bbb1a2",
+                "procedureType": "knowledge",
+                "reasoning": "Procedure reached link node to target_type='System': target_id='default'.",
+                "rawResponses": []
+            },
+            "timestamp": "2026-04-12T03:29:09.849Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db1185191ada4c6a768909"
+        },
+        {
+            "_id": "69db1185fd86f30ddebcdf45",
+            "type": "message",
+            "timestamp": "2026-04-12T03:29:09.944Z",
+            "message": {
+                "_id": "69db1185fd86f30ddebcdf45",
+                "text": "",
+                "textLength": 0,
+                "normalizedText": "",
+                "normalizedTextLength": 0,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:29:09.944Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "697d36e0167231f326d13b26",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "697d36e0167231f326d13b26"
+            },
+            "replyId": "697d36e0167231f326d13b26"
+        },
+        {
+            "_id": "69db12803d6e06b81af0d038",
+            "type": "message",
+            "timestamp": "2026-04-12T03:33:20.102Z",
+            "message": {
+                "_id": "69db12803d6e06b81af0d038",
+                "text": "Hva er statusen på billetten?",
+                "textLength": 29,
+                "normalizedText": "hva er statusen på billetten",
+                "normalizedTextLength": 28,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:33:20.102Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [
+                        {
+                            "created": "2026-04-08T09:24:38.913Z",
+                            "value": "69b1986a728e5ad2176ebe0a",
+                            "annotator": "bossai",
+                            "confidence": "1",
+                            "blocked": false
+                        }
+                    ],
+                    "tokens": [],
+                    "isIntentAIAnnotated": true,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "value": "69b1986a728e5ad2176ebe0a",
+                        "annotator": "bossai",
+                        "confidence": "1",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "nor",
+                        "confidence": 0.9516639709472656
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "nor",
+                    "confidence": 0.9516639709472656
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db128220a03f7353b20c26"
+                },
+                "confidence": "1",
+                "predictedIntent": "69b1986a728e5ad2176ebe0a"
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user has repeatedly asked for the status of their ticket, indicating a clear intention to know the ticket status. This matches the 'Ticket Status' intent in the catalog.",
+                "confidentTask": {
+                    "id": "69b1986a728e5ad2176ebe0a",
+                    "name": "Ticket Status",
+                    "description": "Customer request status of ticket"
+                },
+                "detectedTasks": [
+                    {
+                        "id": "69b1986a728e5ad2176ebe0a",
+                        "name": "Ticket Status",
+                        "description": "Customer request status of ticket"
+                    }
+                ],
+                "unverbalizedResponse": "Jeg forstår at du ønsker å vite statusen på billetten din. Jeg vil håndtere dette for deg.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:33:22.420Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db128220a03f7353b20c1f"
+        },
+        {
+            "_id": "69db12823d6e06b81af0d0b0",
+            "type": "message",
+            "timestamp": "2026-04-12T03:33:22.937Z",
+            "message": {
+                "_id": "69db12823d6e06b81af0d0b0",
+                "text": "Vennligst skriv inn billettnummeret ditt",
+                "textLength": 40,
+                "normalizedText": "vennligst skriv inn billettnummeret ditt",
+                "normalizedTextLength": 40,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:33:22.937Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "69db11b7e536dc03e95cdbd0",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "intentId": "69b1986a728e5ad2176ebe0a",
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "69db11b7e536dc03e95cdbd0"
+            },
+            "replyId": "69db11b7e536dc03e95cdbd0"
+        },
+        {
+            "_id": "69db12aacee9ba32f8b9e2e0",
+            "type": "message",
+            "timestamp": "2026-04-12T03:34:02.691Z",
+            "message": {
+                "_id": "69db12aacee9ba32f8b9e2e0",
+                "text": "6394",
+                "textLength": 4,
+                "normalizedText": "6394",
+                "normalizedTextLength": 4,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:34:02.691Z",
+                "isResponse": false,
+                "type": "automation",
+                "confidence": "1",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [
+                        {
+                            "created": "2026-04-08T09:24:38.913Z",
+                            "value": "69b1986a728e5ad2176ebe0a",
+                            "annotator": "bossai",
+                            "confidence": "1",
+                            "blocked": false
+                        }
+                    ],
+                    "isIntentAIAnnotated": true,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "value": "69b1986a728e5ad2176ebe0a",
+                        "annotator": "bossai",
+                        "confidence": "1",
+                        "blocked": false
+                    },
+                    "tokens": [],
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [],
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "inferenceReasoning": "The conversation clearly shows the user wants to know the status of a support ticket. They have repeatedly asked for the ticket status and, after being prompted for their ticket number, they provided 6394. This maps directly to the use case for requesting the status of a ticket rather than updating it or getting full ticket data.",
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db12ab20a03f7353b210df"
+                },
+                "predictedIntent": "69b1986a728e5ad2176ebe0a"
+            }
+        },
+        {
+            "type": "apiIntegration",
+            "apiIntegration": {
+                "integrationId": "69b198ca1a6364258369f6b3",
+                "scenarioId": "69b198ca1a6364258369f6b2",
+                "scenarioName": "Failure",
+                "scenarioType": "normal",
+                "responseCode": "401",
+                "errorInfo": "{\"error\":\"Couldn't authenticate you\"}",
+                "requestParameters": [
+                    {
+                        "id": "69b199a31a636425836af9fe",
+                        "name": "ticket_number",
+                        "type": "string",
+                        "optional": false,
+                        "value": "6394"
+                    }
+                ],
+                "variableMappings": []
+            },
+            "timestamp": "2026-04-12T03:34:02.871Z",
+            "replyId": "69db11b7e536dc03e95cdbd0",
+            "source": {
+                "type": "node",
+                "replyId": "69db11b7e536dc03e95cdbd0",
+                "nodeId": "69db11f6f4f47b0323bc2879"
+            },
+            "_id": "69db12aa191ada4c6a76aa09"
+        },
+        {
+            "_id": "69db12aacee9ba32f8b9e3d2",
+            "type": "message",
+            "timestamp": "2026-04-12T03:34:03.424Z",
+            "message": {
+                "_id": "69db12aacee9ba32f8b9e3d2",
+                "text": "FEIL!!!!",
+                "textLength": 8,
+                "normalizedText": "feil",
+                "normalizedTextLength": 4,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:34:03.424Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "69db11b7e536dc03e95cdbd0",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "intentId": "69b1986a728e5ad2176ebe0a",
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "69db11b7e536dc03e95cdbd0"
+            },
+            "replyId": "69db11b7e536dc03e95cdbd0"
+        },
+        {
+            "_id": "69db134bff2f204c5ac97a4f",
+            "type": "message",
+            "timestamp": "2026-04-12T03:36:43.063Z",
+            "message": {
+                "_id": "69db134bff2f204c5ac97a4f",
+                "text": "Hva er statusen på billetten?",
+                "textLength": 29,
+                "normalizedText": "hva er statusen på billetten",
+                "normalizedTextLength": 28,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:36:43.063Z",
+                "isResponse": false,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [
+                        {
+                            "created": "2026-04-08T09:25:16.063Z",
+                            "value": "69b1986a728e5ad2176ebe0a",
+                            "annotator": "bossai",
+                            "confidence": "1",
+                            "blocked": false
+                        }
+                    ],
+                    "tokens": [],
+                    "isIntentAIAnnotated": true,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "value": "69b1986a728e5ad2176ebe0a",
+                        "annotator": "bossai",
+                        "confidence": "1",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:16.063Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [
+                    {
+                        "language": "nor",
+                        "confidence": 0.9516639709472656
+                    }
+                ],
+                "mostConfidentDetectedLanguage": {
+                    "language": "nor",
+                    "confidence": 0.9516639709472656
+                },
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db134d191ada4c6a76be4e"
+                },
+                "confidence": "1",
+                "predictedIntent": "69b1986a728e5ad2176ebe0a"
+            }
+        },
+        {
+            "type": "taskIdentificationTriggered",
+            "taskIdentification": {
+                "reasoning": "The user is asking for the status of a ticket, which directly matches the 'Ticket Status' intent in the catalog. Since this intent was previously handled with an error, I will proceed with the same intent again to provide the correct information.",
+                "confidentTask": {
+                    "id": "69b1986a728e5ad2176ebe0a",
+                    "name": "Ticket Status",
+                    "description": "Customer request status of ticket"
+                },
+                "detectedTasks": [
+                    {
+                        "id": "69b1986a728e5ad2176ebe0a",
+                        "name": "Ticket Status",
+                        "description": "Customer request status of ticket"
+                    }
+                ],
+                "unverbalizedResponse": "Jeg forstår at du vil vite statusen på billetten. Jeg håndterer det nå.",
+                "ticketTopics": []
+            },
+            "timestamp": "2026-04-12T03:36:45.420Z",
+            "source": {
+                "type": "gen3"
+            },
+            "_id": "69db134d20a03f7353b229c8"
+        },
+        {
+            "_id": "69db134dff2f204c5ac97ad7",
+            "type": "message",
+            "timestamp": "2026-04-12T03:36:45.953Z",
+            "message": {
+                "_id": "69db134dff2f204c5ac97ad7",
+                "text": "Vennligst skriv inn billettnummeret ditt",
+                "textLength": 40,
+                "normalizedText": "vennligst skriv inn billettnummeret ditt",
+                "normalizedTextLength": 40,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:36:45.953Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "69db11b7e536dc03e95cdbd0",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "intentId": "69b1986a728e5ad2176ebe0a",
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "69db11b7e536dc03e95cdbd0"
+            },
+            "replyId": "69db11b7e536dc03e95cdbd0"
+        },
+        {
+            "_id": "69db1355f26b4467c5f22792",
+            "type": "message",
+            "timestamp": "2026-04-12T03:36:53.665Z",
+            "message": {
+                "_id": "69db1355f26b4467c5f22792",
+                "text": "6394",
+                "textLength": 4,
+                "normalizedText": "6394",
+                "normalizedTextLength": 4,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:36:53.665Z",
+                "isResponse": false,
+                "type": "automation",
+                "confidence": "1",
+                "hiddenInAnnotation": false,
+                "annotation": {
+                    "intent": [
+                        {
+                            "created": "2026-04-08T09:24:38.913Z",
+                            "value": "69b1986a728e5ad2176ebe0a",
+                            "annotator": "bossai",
+                            "confidence": "1",
+                            "blocked": false
+                        }
+                    ],
+                    "isIntentAIAnnotated": true,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "value": "69b1986a728e5ad2176ebe0a",
+                        "annotator": "bossai",
+                        "confidence": "1",
+                        "blocked": false
+                    },
+                    "tokens": [],
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "cluster": {
+                        "created": "2026-04-08T09:24:38.913Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "entities": [],
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "detectedLanguages": [],
+                "platform": "sunshine",
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "inferenceReasoning": "The user has clearly provided a ticket number in response to the bot’s prompt to check ticket status. This aligns directly with requesting the status of a ticket, which matches the Ticket Status use case. No other use cases are relevant, and the request is not ambiguous.",
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "actions": [],
+                "failedActions": [],
+                "buttons": [],
+                "customInstructions": [],
+                "appliedSearchRule": [],
+                "kbMetaData": [],
+                "__v": 0,
+                "activeLanguage": {
+                    "languageId": "697d36e0167231f326d13b23",
+                    "language": "nor",
+                    "localeInfo": [
+                        "nor",
+                        "no"
+                    ],
+                    "_id": "69db135620a03f7353b22a85"
+                },
+                "predictedIntent": "69b1986a728e5ad2176ebe0a"
+            }
+        },
+        {
+            "type": "apiIntegration",
+            "apiIntegration": {
+                "integrationId": "69b198ca1a6364258369f6b3",
+                "scenarioId": "69b198ca1a6364258369f6b1",
+                "scenarioName": "Success",
+                "scenarioType": "normal",
+                "responseCode": "200",
+                "requestParameters": [
+                    {
+                        "id": "69b199a31a636425836af9fe",
+                        "name": "ticket_number",
+                        "type": "string",
+                        "optional": false,
+                        "value": "6394"
+                    }
+                ],
+                "variableMappings": [
+                    {
+                        "name": "ticket_status",
+                        "value": "open",
+                        "sanitize": false
+                    }
+                ]
+            },
+            "timestamp": "2026-04-12T03:36:54.246Z",
+            "replyId": "69db11b7e536dc03e95cdbd0",
+            "source": {
+                "type": "node",
+                "replyId": "69db11b7e536dc03e95cdbd0",
+                "nodeId": "69db11f6f4f47b0323bc2879"
+            },
+            "_id": "69db1356191ada4c6a76beef"
+        },
+        {
+            "_id": "69db1356f26b4467c5f228b0",
+            "type": "message",
+            "timestamp": "2026-04-12T03:36:54.666Z",
+            "message": {
+                "_id": "69db1356f26b4467c5f228b0",
+                "text": "Status for billettnummer\n6394 is open",
+                "textLength": 37,
+                "normalizedText": "status for billettnummer 6394 is open",
+                "normalizedTextLength": 37,
+                "conversationId": "71d54e99-e81c-4f56-b88b-1df051a84232",
+                "platformConversationId": "69db0f8bef68ef95de59d383",
+                "bot": "682f6104fea69370ed51bc71",
+                "sendTime": "2026-04-12T03:36:54.666Z",
+                "isResponse": true,
+                "type": "automation",
+                "hiddenInAnnotation": false,
+                "replyId": "69db11b7e536dc03e95cdbd0",
+                "annotation": {
+                    "intent": [],
+                    "tokens": [],
+                    "isIntentAIAnnotated": false,
+                    "isIntentHumanAnnotated": false,
+                    "isSlotsAIAnnotated": false,
+                    "isSlotsHumanAnnotated": false,
+                    "mostConfidentIntent": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    },
+                    "cluster": {
+                        "created": "2026-04-08T09:25:13.980Z",
+                        "blocked": false
+                    }
+                },
+                "annotationCandidateScore": -1,
+                "testMessage": false,
+                "forwardedToHuman": false,
+                "forwardedToHumanByEmail": false,
+                "forwardedToHumanByCustomEscalation": false,
+                "forwardFailed": false,
+                "imported": false,
+                "moduleMessage": false,
+                "channel": "chat",
+                "carouselData": {
+                    "cards": []
+                },
+                "platform": "sunshine",
+                "buttons": [],
+                "isButtonClick": false,
+                "notUnderstood": false,
+                "llmAnswerNodeTriggered": false,
+                "isLlmAnswer": false,
+                "customInstructions": [],
+                "botPersonality": {
+                    "pronounFormality": []
+                },
+                "appliedSearchRule": [],
+                "identifiedTasks": [],
+                "collectParameters": [],
+                "intentId": "69b1986a728e5ad2176ebe0a",
+                "botMessageSource": "dialog",
+                "kbMetaData": [],
+                "actions": [],
+                "failedActions": [],
+                "entities": [],
+                "detectedLanguages": [],
+                "__v": 0
+            },
+            "source": {
+                "type": "node",
+                "replyId": "69db11b7e536dc03e95cdbd0"
+            },
+            "replyId": "69db11b7e536dc03e95cdbd0"
+        },
+        {
+            "type": "action",
+            "action": {
+                "id": "68b71e9ab861e5b7b910b16f",
+                "task": "addLabel",
+                "sanitize": false,
+                "inputs": [
+                    {
+                        "values": [
+                            "chat_inactive"
+                        ]
+                    }
+                ],
+                "name": "inactive convo",
+                "target": "conversation",
+                "dataV2": [
+                    {
+                        "value": [
+                            "chat_inactive"
+                        ]
+                    }
+                ]
+            },
+            "timestamp": "2026-04-12T04:36:51.251Z",
+            "source": {
+                "type": "event",
+                "eventId": "68b71ffb199d29056cec3be3",
+                "eventName": "inactivity"
+            },
+            "_id": "69db21633b42a4a39ab282fa"
+        }
+    ]
+}

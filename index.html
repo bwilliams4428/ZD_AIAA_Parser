@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZD AIAA Parser</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+                        mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+                    },
+                    colors: {
+                        border: 'hsl(var(--border))',
+                        input: 'hsl(var(--input))',
+                        ring: 'hsl(var(--ring))',
+                        background: 'hsl(var(--background))',
+                        foreground: 'hsl(var(--foreground))',
+                        primary: {
+                            DEFAULT: 'hsl(var(--primary))',
+                            foreground: 'hsl(var(--primary-foreground))',
+                        },
+                        secondary: {
+                            DEFAULT: 'hsl(var(--secondary))',
+                            foreground: 'hsl(var(--secondary-foreground))',
+                        },
+                        muted: {
+                            DEFAULT: 'hsl(var(--muted))',
+                            foreground: 'hsl(var(--muted-foreground))',
+                        },
+                        accent: {
+                            DEFAULT: 'hsl(var(--accent))',
+                            foreground: 'hsl(var(--accent-foreground))',
+                        },
+                        card: {
+                            DEFAULT: 'hsl(var(--card))',
+                            foreground: 'hsl(var(--card-foreground))',
+                        },
+                    },
+                    borderRadius: {
+                        lg: 'var(--radius)',
+                        md: 'calc(var(--radius) - 2px)',
+                        sm: 'calc(var(--radius) - 4px)',
+                    },
+                },
+            },
+        }
+    </script>
+    <!-- Motion: CSS animations handle all transitions natively -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-background text-foreground font-sans min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+        <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="flex items-center gap-2">
+                    <div class="w-7 h-7 rounded-md bg-primary flex items-center justify-center">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <span class="font-semibold text-sm tracking-tight">ZD AIAA Parser</span>
+                </div>
+                <div class="hidden sm:flex h-5 w-px bg-border"></div>
+                <span class="hidden sm:block text-xs text-muted-foreground">Zendesk AI Agent Advanced Analyzer</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <span id="header-status" class="hidden items-center gap-1.5 text-xs text-muted-foreground">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    Parsed
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-8">
+
+        <!-- Input Card -->
+        <div id="input-card" class="card-enter">
+            <div class="rounded-lg border border-border bg-card shadow-sm overflow-hidden">
+                <div class="p-6 pb-4">
+                    <div class="flex items-start justify-between gap-4">
+                        <div>
+                            <h2 class="text-base font-semibold leading-none tracking-tight">Paste JSON Data</h2>
+                            <p class="text-sm text-muted-foreground mt-1.5">Copy the response body from your browser's Network tab</p>
+                        </div>
+                        <span class="inline-flex items-center rounded-full border border-border px-2.5 py-0.5 text-xs font-medium text-muted-foreground">
+                            Network Tab
+                        </span>
+                    </div>
+                </div>
+                <div class="px-6 pb-2">
+                    <textarea
+                        id="json-input"
+                        class="json-textarea w-full min-h-[180px] max-h-[320px] resize-y rounded-md border border-input bg-background/50 px-3 py-2.5 text-sm font-mono ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 transition-shadow"
+                        placeholder='{"conversation": {...}, "log": [...]}'
+                    ></textarea>
+                </div>
+                <div class="px-6 py-4 flex items-center gap-2 border-t border-border/50 bg-muted/20">
+                    <button id="parse-btn" onclick="parseJSON()"
+                        class="btn-primary inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring transition-all">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        Parse Conversation
+                    </button>
+                    <button id="sample-btn" onclick="loadSample()"
+                        class="btn-secondary inline-flex items-center gap-2 rounded-md border border-input bg-background px-4 py-2 text-sm font-medium shadow-sm hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring transition-all">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+                        Load Sample
+                    </button>
+                    <button id="clear-btn" onclick="clearAll()"
+                        class="btn-ghost inline-flex items-center gap-2 rounded-md px-4 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring transition-all">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg>
+                        Clear
+                    </button>
+                </div>
+            </div>
+            <div id="error-msg" class="hidden mt-3 rounded-md border border-destructive/30 bg-destructive/5 px-4 py-3 text-sm text-destructive flex items-center gap-2">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <span id="error-text"></span>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div id="results" class="hidden space-y-4 mt-6">
+
+            <!-- Overview -->
+            <div id="overview-section" class="card-enter rounded-lg border border-border bg-card shadow-sm">
+                <div class="p-6 pb-4">
+                    <div class="flex items-center justify-between gap-4">
+                        <div>
+                            <h2 class="text-base font-semibold leading-none tracking-tight">Conversation Overview</h2>
+                        </div>
+                        <div id="status-badges" class="flex items-center gap-2"></div>
+                    </div>
+                </div>
+                <div class="px-6 pb-6">
+                    <div id="overview-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3"></div>
+                </div>
+            </div>
+
+            <!-- Conversation Data + Labels side by side -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+
+                <!-- Conversation Data -->
+                <div id="convdata-section" class="card-enter rounded-lg border border-border bg-card shadow-sm">
+                    <div class="p-6 pb-4">
+                        <h2 class="text-base font-semibold leading-none tracking-tight">Session Data</h2>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <div id="convo-data-grid" class="space-y-2"></div>
+                    </div>
+                </div>
+
+                <!-- Labels & Flags -->
+                <div id="labels-section" class="card-enter rounded-lg border border-border bg-card shadow-sm">
+                    <div class="p-6 pb-4">
+                        <h2 class="text-base font-semibold leading-none tracking-tight">Labels &amp; Flags</h2>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <div id="labels-container" class="flex flex-wrap gap-1.5"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Translation Toggle -->
+            <div id="translation-section" class="card-enter rounded-lg border border-border bg-card shadow-sm">
+                <div class="p-5 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-md bg-violet-50 border border-violet-100 flex items-center justify-center">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium">Auto-translate non-English</p>
+                            <p class="text-xs text-muted-foreground">Powered by MyMemory free translation API</p>
+                        </div>
+                    </div>
+                    <label class="switch-label relative inline-flex cursor-pointer items-center">
+                        <input type="checkbox" id="translate-toggle" onchange="toggleTranslation()" class="sr-only peer">
+                        <div class="switch peer h-5 w-9 rounded-full border border-input bg-muted after:absolute after:left-[2px] after:top-[2px] after:h-4 after:w-4 after:rounded-full after:bg-white after:shadow-sm after:transition-all peer-checked:bg-violet-600 peer-checked:border-violet-600 peer-checked:after:translate-x-4"></div>
+                    </label>
+                </div>
+                <div id="translation-status" class="hidden border-t border-border/50 px-5 py-3 text-xs text-muted-foreground flex items-center gap-2">
+                    <svg class="animate-spin w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+                    <span id="translation-status-text">Translating...</span>
+                </div>
+            </div>
+
+            <!-- Conversation Flow -->
+            <div id="flow-section" class="card-enter rounded-lg border border-border bg-card shadow-sm overflow-hidden">
+                <div class="p-6 pb-4 flex items-start justify-between gap-4">
+                    <div>
+                        <h2 class="text-base font-semibold leading-none tracking-tight">Conversation Flow</h2>
+                        <p class="text-xs text-muted-foreground mt-1.5">Chronological log of all events</p>
+                    </div>
+                    <!-- Legend -->
+                    <div class="flex flex-wrap items-center gap-3 text-xs text-muted-foreground">
+                        <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-sky-400"></span>AI Agent</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-pink-400"></span>User</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-400"></span>Action</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-violet-400"></span>System</span>
+                    </div>
+                </div>
+                <!-- Source type legend -->
+                <div class="px-6 pb-4 flex flex-wrap gap-1.5">
+                    <span class="source-pill bg-sky-50 text-sky-700 border-sky-200 border rounded-full px-2 py-0.5 text-[11px] font-medium">Dialog</span>
+                    <span class="source-pill bg-amber-50 text-amber-700 border-amber-200 border rounded-full px-2 py-0.5 text-[11px] font-medium">Procedure</span>
+                </div>
+                <div class="border-t border-border/50">
+                    <div id="conversation-flow" class="divide-y divide-border/50"></div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="border-t border-border/40 mt-12 py-6">
+        <div class="max-w-6xl mx-auto px-6 text-center text-xs text-muted-foreground">
+            ZD AIAA Parser &mdash; Zendesk AI Agent Advanced Conversation Analyzer
+        </div>
+    </footer>
+
+    <script src="js/sample-data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
