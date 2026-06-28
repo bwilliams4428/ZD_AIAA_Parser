@@ -104,7 +104,7 @@
                         placeholder='{"conversation": {...}, "log": [...]}'
                     ></textarea>
                 </div>
-                <div class="px-6 py-4 flex items-center gap-2 border-t border-border/50 bg-muted/20">
+                <div class="px-6 py-4 flex items-center gap-2 border-t border-border/50 bg-muted/20 flex-wrap">
                     <button id="parse-btn" onclick="parseJSON()"
                         class="btn-primary inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring transition-all">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
@@ -120,6 +120,26 @@
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg>
                         Clear
                     </button>
+                    <!-- Region selector -->
+                    <div class="flex items-center gap-2 ml-auto">
+                        <span class="text-xs text-muted-foreground font-medium">Server Region:</span>
+                        <div class="flex items-center rounded-md border border-input bg-background p-0.5 gap-0.5">
+                            <button id="region-us" onclick="setRegion('us')"
+                                class="region-btn region-active px-3 py-1 rounded text-xs font-semibold transition-all">
+                                <span class="flex items-center gap-1">
+                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                                    US
+                                </span>
+                            </button>
+                            <button id="region-eu" onclick="setRegion('eu')"
+                                class="region-btn px-3 py-1 rounded text-xs font-semibold transition-all text-muted-foreground hover:text-foreground">
+                                <span class="flex items-center gap-1">
+                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                                    EU
+                                </span>
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div id="error-msg" class="hidden mt-3 rounded-md border border-destructive/30 bg-destructive/5 px-4 py-3 text-sm text-destructive flex items-center gap-2">
@@ -144,6 +164,7 @@
                 <div class="px-6 pb-6">
                     <div id="overview-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3"></div>
                 </div>
+                <div id="logs-section" class="hidden border-t border-border/50 px-6 py-4"></div>
             </div>
 
             <!-- Conversation Data + Labels side by side -->

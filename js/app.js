@@ -6,6 +6,74 @@
 let parsedData = null;
 let translationEnabled = false;
 let translationCache = {};
+let selectedRegion = 'us';
+
+// ---- Region selector ----
+function setRegion(region) {
+    selectedRegion = region;
+    document.getElementById('region-us').classList.toggle('region-active', region === 'us');
+    document.getElementById('region-eu').classList.toggle('region-active', region === 'eu');
+    document.getElementById('region-us').classList.toggle('text-muted-foreground', region !== 'us');
+    document.getElementById('region-eu').classList.toggle('text-muted-foreground', region !== 'eu');
+    if (parsedData) {
+        renderLogsSection();
+        updateRagaLogLinks();
+    }
+}
+
+// ---- Datadog URL builders ----
+function buildConvLogsUrl(region, conv) {
+    const id = encodeURIComponent(conv._id || '');
+    const convId = encodeURIComponent(conv.conversationId || '');
+    const from = conv.startTime ? conv.startTime - 3600000 : Date.now() - 86400000;
+    const to = (conv.endTime || conv.startTime) ? ((conv.endTime || conv.startTime) + 3600000) : Date.now();
+    const query = `service%3Aai-agents-%2A%20env%3Aproduction%20%28%40conversationId%3A${id}%20OR%20%40conversation_id%3A${convId}%20OR%20%22${convId}%22%20OR%20%22${id}%22%29%20-%40application%3A%28ai-agents-dashboard-backend%20OR%20ai-agents-canary-service%20OR%20ai-agents-dashboard-frontend%20OR%20ai-agents-segments%20OR%20ai-agents-looker-middleware%29%20-%40http_request.request%3A%28%22POST%20%2Fapi%2Fbot%2Ffind-by-id-without-secrets%22%20OR%20%22POST%20%2Fdashboard%2Fconversation-log%2Fread-by-conversation-id%22%20OR%20%22POST%20%2Fapi%2Fconversation%2FgetConversations%22%20OR%20%22POST%20%2Fapi%2Fconversation%2Fget-labels%22%20OR%20%22POST%20%2Fapi%2Fbot%2Fread-basic-info-by-user-role%22%20OR%20%22POST%20%2Fdashboard%2Faction%2Fread-list%22%20OR%20%22POST%20%2Fapi%2Fget-personas%22%29`;
+    if (region === 'eu') {
+        return `https://app.datadoghq.eu/logs?query=${query}&agg_m=count&agg_m_source=base&agg_t=count&cols=service&messageDisplay=inline&refresh_mode=sliding&saved-view-id=202773&storage=hot&stream_sort=asc&viz=stream&from_ts=${from}&to_ts=${to}&live=true`;
+    }
+    return `https://zendesk.datadoghq.com/logs?query=${query}&additional_filters=%5B%5D&cols=service&fromUser=true&messageDisplay=inline&refresh_mode=sliding&saved-view-id=3917195&storage=hot&stream_sort=asc&viz=stream&from_ts=${from}&to_ts=${to}&live=true`;
+}
+
+function buildRagaLogsUrl(region, botId) {
+    const conv = parsedData?.conversation;
+    const from = conv?.startTime ? conv.startTime - 3600000 : Date.now() - 86400000;
+    const to = (conv?.endTime || conv?.startTime) ? ((conv.endTime || conv.startTime) + 3600000) : Date.now();
+    const bid = encodeURIComponent(botId || '');
+    if (region === 'eu') {
+        return `https://app.datadoghq.eu/logs?query=env%3Aproduction%20service%3Aai-agents-raga%20%22Retrieved%20sources%22%20%40bot_id%3A${bid}&agg_m=count&agg_m_source=base&agg_t=count&cols=host%2Cservice&fromUser=true&messageDisplay=inline&refresh_mode=sliding&saved-view-id=185899&storage=hot&stream_sort=desc&viz=stream&from_ts=${from}&to_ts=${to}&live=true`;
+    }
+    return `https://zendesk.datadoghq.com/logs?query=env%3Aproduction%20service%3Aai-agents-raga%20%22Retrieved%20sources%22%20%40bot_id%3A${bid}&agg_m=count&agg_m_source=base&agg_t=count&cols=service&fromUser=true&messageDisplay=inline&refresh_mode=sliding&saved-view-id=3917195&storage=hot&stream_sort=asc&viz=stream&from_ts=${from}&to_ts=${to}&live=true`;
+}
+
+// ---- Logs section (inside overview card) ----
+function renderLogsSection() {
+    const conv = parsedData.conversation;
+    const logsEl = document.getElementById('logs-section');
+    const url = buildConvLogsUrl(selectedRegion, conv);
+    const regionLabel = selectedRegion === 'eu' ? 'EU' : 'US';
+    logsEl.classList.remove('hidden');
+    logsEl.innerHTML = `
+        <div class="flex items-center gap-3 flex-wrap">
+            <div class="flex items-center gap-1.5 text-xs text-muted-foreground">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                <span class="font-medium">Server Logs</span>
+            </div>
+            <a href="${url}" target="_blank" class="dd-log-btn dd-log-btn-purple">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                View Conversation Logs (${regionLabel})
+                <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <span class="text-[11px] text-muted-foreground font-mono">Opens Datadog ${regionLabel === 'EU' ? 'EU' : 'US'} · Filtered to this conversation</span>
+        </div>`;
+}
+
+// Update all RAGA log links already in the DOM when region changes
+function updateRagaLogLinks() {
+    document.querySelectorAll('.raga-log-link').forEach(el => {
+        const botId = el.dataset.botId;
+        if (botId) el.href = buildRagaLogsUrl(selectedRegion, botId);
+    });
+}
 
 // ---- Language code mapping ----
 const LANG_NAMES = {
@@ -176,6 +244,8 @@ function clearAll() {
     document.getElementById('error-msg').classList.remove('flex');
     document.getElementById('header-status').classList.add('hidden');
     document.getElementById('header-status').classList.remove('flex');
+    document.getElementById('logs-section').classList.add('hidden');
+    document.getElementById('logs-section').innerHTML = '';
     parsedData = null;
     translationEnabled = false;
     translationCache = {};
@@ -189,6 +259,7 @@ function renderAll() {
     const results = document.getElementById('results');
     results.classList.remove('hidden');
     renderOverview();
+    renderLogsSection();
     renderConvoData();
     renderLabels();
     renderConversationFlow();
@@ -411,11 +482,22 @@ function renderMessage(entry, idx, convLang, baseClass) {
         procHtml = `<div class="proc-step-block mt-2.5">Step ${esc(msg.procedureStepId)} &mdash; ${esc(msg.procedureSubFlowName)}</div>`;
     }
 
-    // KB metadata
+    // KB metadata + RAGA logs link
     let kbHtml = '';
     if (msg.kbMetaData && msg.kbMetaData.length > 0) {
+        const ragaUrl = buildRagaLogsUrl(selectedRegion, botId);
+        const regionLabel = selectedRegion === 'eu' ? 'EU' : 'US';
         kbHtml = `<div class="mt-3 rounded-md border border-emerald-200 bg-emerald-50/60 p-3">
-            <p class="text-[10px] font-semibold uppercase tracking-wider text-emerald-700 mb-1.5">Knowledge Sources</p>
+            <div class="flex items-center justify-between mb-1.5 flex-wrap gap-2">
+                <p class="text-[10px] font-semibold uppercase tracking-wider text-emerald-700">Knowledge Sources</p>
+                <a href="${ragaUrl}" target="_blank"
+                   class="raga-log-link dd-log-btn dd-log-btn-green"
+                   data-bot-id="${escAttr(botId)}">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                    View RAGA Logs (${regionLabel})
+                    <svg width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+            </div>
             ${msg.kbMetaData.map(kb => `
                 <div class="kb-source-card rounded px-2 py-1 text-xs">
                     <span class="font-medium text-emerald-800">${esc(kb.kbName)}</span>
